@@ -1,8 +1,8 @@
 {
-  "version": "6.4.6",
-  "displayVersion": "6.4.6",
-  "installerUrl": "https://github.com/Taikoljmjjk/vietdub-studio-releases/releases/download/v6.4.6/VietDub-V6.4.6-Setup.exe",
-  "sha512": "C72D155FC47684714EB095803498E25BF01CD0A3616778B0718FB60E57F44454C28A6D3BD72CAFC67FC87C34BB8BF6F03FDB749A8DCB4E7B4CA32A286EDCCC9F",
-  "size": 1571503654,
-  "notes": "Bản cập nhật VietDub Studio V6.4.6."
+  "version": "6.4.7",
+  "displayVersion": "6.4.7",
+  "installerUrl": "https://github.com/Taikoljmjjk/vietdub-studio-releases/releases/download/v6.4.7/VietDub-V6.4.7-Setup.exe",
+  "sha512": "15132F96D72D2B283CEF1FE4AD4329DBA53FDCE55354FC7B490A07D8D763DED2FBB4716FB406BE5AF4A12CDE7E943D24BE1B50655D62B104FB609F3E781067D6",
+  "size": 1543589094,
+  "notes": "Bản cập nhật VietDub Studio V6.4.7."
 }
