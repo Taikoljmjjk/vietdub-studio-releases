@@ -1,8 +1,8 @@
 {
-  "version": "6.5.0",
-  "displayVersion": "6.5.0",
-  "installerUrl": "https://github.com/Taikoljmjjk/vietdub-studio-releases/releases/download/v6.5.0/VietDub-V6.5.0-Setup.exe",
-  "sha512": "E5870BD3D554252AE2E0464EC1E2FC63F44F0E7C3E8B22D56615CCA0F0DFC982E7CF51A46C36692F8EDEB7EE5B6FC700293908C2E9EEBEE745B9FCAA6759C342",
-  "size": 1539466244,
-  "notes": "Bản cập nhật VietDub Studio V6.5.0."
+  "version": "6.5.1",
+  "displayVersion": "6.5.1",
+  "installerUrl": "https://github.com/Taikoljmjjk/vietdub-studio-releases/releases/download/v6.5.1/VietDub-V6.5.1-Setup.exe",
+  "sha512": "BB20F2C6625EC603BF40ABB4601925D535244A5AD6F6316E917EC2733D5F06A6C26718962195A73ED18FD3764209172307D2B8DF0AAB721A3136D2443A02063E",
+  "size": 1567268275,
+  "notes": "Bản cập nhật VietDub Studio V6.5.1: Tích hợp nền tảng Google Flow (đang phát triển - tạm khóa an toàn), sửa lỗi đếm lượt & hiển thị số dư credit RevidAPI, cảnh báo model video tắt âm thanh, đổi menu Mô hình tạo ảnh sang dạng thả xuống chuẩn."
 }
