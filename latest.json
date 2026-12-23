@@ -1,8 +1,8 @@
 {
-  "version": "6.5.2",
-  "displayVersion": "6.5.2",
-  "installerUrl": "https://github.com/Taikoljmjjk/vietdub-studio-releases/releases/download/v6.5.2/VietDub-V6.5.2-Setup.exe",
-  "sha512": "FF8BB36D9317ADB15AC0162851AEBF8FAF29B8BC57C1D6A7704BBDFC0149D291441D15658277CC7CF8D67811CDAAB3890D9627FFE21CD6DCB5AE8734B1284DE4",
-  "size": 1582506605,
-  "notes": "Bản cập nhật VietDub Studio V6.5.2."
+  "version": "6.5.3",
+  "displayVersion": "6.5.3",
+  "installerUrl": "https://github.com/Taikoljmjjk/vietdub-studio-releases/releases/download/v6.5.3/VietDub-V6.5.3-Setup.exe",
+  "sha512": "A2EFF69CFD7ED79975D06DBAD0D91C5E6CA8DCF29906F63FB339843B5FBE9BB9B48ACAE938A4DBDAF3F1121BFB61377AED6908D37DF55DA029BC1B39207D56D7",
+  "size": 1583118335,
+  "notes": "Bản cập nhật VietDub Studio V6.5.3."
 }
