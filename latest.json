@@ -1,8 +1,8 @@
 {
-  "version": "6.5.3",
-  "displayVersion": "6.5.3",
-  "installerUrl": "https://github.com/Taikoljmjjk/vietdub-studio-releases/releases/download/v6.5.3/VietDub-V6.5.3-Setup.exe",
-  "sha512": "A2EFF69CFD7ED79975D06DBAD0D91C5E6CA8DCF29906F63FB339843B5FBE9BB9B48ACAE938A4DBDAF3F1121BFB61377AED6908D37DF55DA029BC1B39207D56D7",
-  "size": 1583118335,
-  "notes": "Bản cập nhật VietDub Studio V6.5.3."
+    "version":  "6.5.4",
+    "displayVersion":  "6.5.4",
+    "installerUrl":  "https://github.com/Taikoljmjjk/vietdub-studio-releases/releases/download/v6.5.4/VietDub-V6.5.4-Lite-Setup.exe",
+    "sha512":  "49A4B40F296B794D828E1FDA515CFDF7FCBFFF186CA9DDD93D4861DFA233D07344C1DF487097CC048BB5A376700F82F213C2B1D87AF43615136B1B0815E874D6",
+    "size":  1529838109,
+    "notes":  "V6.5.4 (Bản vá khẩn cấp): Sửa triệt để lỗi Gemini Pha 2 báo đã kết nối nhưng không gửi được nội dung / kẹt không phản hồi (chặn nạp nhầm file cũ khi cập nhật đè, hoãn thu nhỏ tới khi Gemini tải xong, tự bật cửa sổ khi gửi/nhận rồi tự thu nhỏ lại)."
 }
